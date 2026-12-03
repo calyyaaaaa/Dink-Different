@@ -1,0 +1,264 @@
+/* Google Font (Poppins) para sa buong site */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+/* Smooth scroll at full height reference para sa sticky footer */
+html {
+    scroll-behavior: smooth;
+    height: 100% !important;
+}
+
+/* 1. BUONG PAGE BACKGROUND, FONT & STICKY FOOTER LAYOUT */
+body {
+    display: flex !important;
+    flex-direction: column !important;
+    min-height: 100vh !important;
+    height: auto !important;
+    font-family: 'Poppins', Arial, Helvetica, sans-serif !important;
+    background-color: #f3f7f4 !important; /* Main bg ng pages (openplays, rankings, etc.) */
+    color: #1e293b !important; /* Default text color */
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+/* FEATURED OPEN PLAYS SECTION (index.php) */
+#openplays {
+    background-color: #371313 !important; /* Dark bg ng Featured Open Plays */
+}
+
+#openplays h2 {
+    color: #ffffff !important; /* "Featured Open Plays" heading */
+}
+
+#openplays .btn-outline-success {
+    color: #ffffff !important; /* "View Live Open Plays" button */
+    border-color: #ffffff !important;
+}
+
+#openplays .btn-outline-success:hover {
+    background-color: #ffffff !important;
+    border-color: #ffffff !important;
+    color: #40051b !important;
+}
+
+/* Light sections bg (Hero banner at Featured Courts sa index.php) */
+.bg-light {
+    background-color: #cdc4c8 !important;
+}
+
+/* 2. NAVBAR (Top menu bar sa lahat ng pages) */
+.navbar.bg-success {
+    background: linear-gradient(135deg, #40051b 0%, #561e33 100%) !important;
+    box-shadow: 0 4px 12px rgba(17, 75, 47, 0.18);
+    padding-top: 0.8rem;
+    padding-bottom: 0.8rem;
+}
+
+/* "Dink Different" brand title sa navbar */
+.navbar-brand {
+    color: #ffffff !important;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+}
+
+/* Menu links sa navbar (Home, Open Plays, etc.) */
+.nav-link {
+    color: rgba(255, 255, 255, 0.88) !important;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+/* Navbar links kapag naka-hover o active page */
+.nav-link:hover,
+.nav-link.active {
+    color: #ef9090 !important;
+    font-weight: 600;
+}
+
+/* 3. HERO BANNER (Welcome section sa taas ng index.php) */
+.hero {
+    border-bottom: 2px solid #cb6685 !important;
+}
+
+/* Main Hero title ("Think Different. Dink Different") */
+.hero h1 {
+    color: #40051b !important;
+    letter-spacing: -0.5px;
+}
+
+/* Subtitle paragraph sa Hero */
+.hero .lead {
+    color: #334155 !important;
+}
+
+/* 4. HEADINGS (Section titles at venue names) */
+h2, h4, h5 {
+    color: #280d17;
+}
+
+/* 5. CARDS / CONTAINERS (Mga puting kahon sa buong site) */
+.card {
+    background-color: #ffffff !important;
+    border: 1px solid #d8e6dd !important;
+    border-radius: 16px !important;
+    box-shadow: 0 6px 18px rgba(17, 75, 47, 0.06) !important;
+    transition: transform 0.22s ease, box-shadow 0.22s ease;
+    overflow: hidden;
+}
+
+/* Card lift effect pag tinutukan ng mouse */
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px rgba(17, 75, 47, 0.13) !important;
+}
+
+/* 6. FORM INPUTS & DROPDOWNS (Login, Register, Search filters, Admin) */
+.form-control,
+.form-select {
+    border-radius: 10px !important;
+    border: 1px solid #161516 !important;
+    background-color: #ffffff !important;
+    color: #30111d !important;
+}
+
+/* Input box glow pag nagta-type */
+.form-control:focus,
+.form-select:focus {
+    border-color: #161516 !important;
+    box-shadow: 0 0 0 0.2rem hwb(342 7% 57% / 0.18) !important;
+}
+
+/* 7. BUTTONS & PRICE BADGES */
+/* Solid buttons (JOIN GAME, Book Court, Search) & Price badges */
+.btn-success,
+.badge.bg-success {
+    background-color: #40051b !important;
+    border-color: #40051b !important;
+    color: #ffffff !important;
+    border-radius: 10px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.btn-success:hover {
+    background-color: #b56868 !important;
+    border-color: #b56868 !important;
+    transform: translateY(-1px);
+}
+
+/* Outline buttons (Court Rental sa Hero, Check Court Schedule, OPEN slots) */
+.btn-outline-success {
+    color: #40051b !important;
+    border-color: #40051b !important;
+    border-radius: 10px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.btn-outline-success:hover {
+    background-color: #6c3b4d !important;
+    border-color: #40051b !important;
+    color: #ffffff !important;
+}
+
+/* Dark buttons (Register Now, Dashboard, Logout) */
+.btn-dark {
+    background-color: #0f0a0c !important;
+    border-color: #0f0a0c !important;
+    border-radius: 10px;
+    font-weight: 600;
+}
+
+/* Gray buttons (Reset, Close) */
+.btn-secondary {
+    border-radius: 10px;
+    font-weight: 600;
+}
+
+/* 8. TABLES & HIGHLIGHTED TEXT (Rankings, Dashboard, Admin) */
+.table {
+    border-color: #d8e6dd !important;
+    vertical-align: middle;
+}
+
+/* Table header row (Rank, Player, Skill Level, Points) */
+.table-success,
+.table-success th {
+    --bs-table-bg: #40051b;
+    --bs-table-color: #ffffff;
+    background-color: #40051b !important;
+    color: #ffffff !important;
+    font-weight: 600;
+}
+
+/* Colored text (Points sa Rankings, Price text, Total amount) */
+.text-success,
+.link-success {
+    color: #40051b !important;
+}
+
+/* "Login here" / "Register here" links sa auth cards */
+.card p a {
+    color: #40051b !important;
+    font-weight: 600;
+    text-decoration: underline;
+}
+
+.link-success:hover,
+.card p a:hover {
+    color: #561e33 !important;
+}
+
+/* 9. IMAGES & AVATARS */
+/* Venue photos sa Featured Courts & Court Rental */
+.court-img {
+    height: 220px;
+    object-fit: cover;
+    width: 100%;
+}
+
+/* Malaking profile picture sa Dashboard */
+.avatar-img {
+    width: 105px;
+    height: 105px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #40051b;
+    box-shadow: 0 4px 12px hwb(342 7% 57% / 0.15);
+}
+
+/* Maliit na profile picture sa Rankings table */
+.avatar-sm {
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid #40051b;
+}
+
+/* 10. FOOTER (Pinakababang bar sa lahat ng pages) */
+footer {
+    margin-top: auto !important; /* Pinapanatili ang footer sa pinakadulo */
+    background: #0f0a0c !important;
+    color: #f8fafc !important;
+    border-top: 4px solid #40051b;
+}
+
+/* "Follow Dink Different" text sa footer */
+footer h5 {
+    color: #ffffff !important;
+}
+
+/* Facebook & Instagram icons sa footer */
+footer a {
+    color: #ffffff !important;
+    font-size: 24px;
+    margin: 0 10px;
+    text-decoration: none;
+    display: inline-block;
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+
+footer a:hover {
+    color: #ef9090 !important;
+    transform: scale(1.15);
+}
